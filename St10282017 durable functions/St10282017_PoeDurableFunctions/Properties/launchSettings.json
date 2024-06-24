@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "St10282017_PoeDurableFunctions": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7195"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "httpPort": 34355,
+      "useSSL": false
+    }
+  }
+}
