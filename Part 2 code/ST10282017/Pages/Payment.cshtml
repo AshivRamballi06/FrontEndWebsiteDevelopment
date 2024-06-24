@@ -1,0 +1,129 @@
+﻿@page
+@model ST10282017.Pages.PaymentModel
+@{
+    ViewData["Title"] = "Payment";
+}
+
+<h2>Payment Details</h2>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-size: cover;
+        background-position: center;
+        background-image: linear-gradient(rgba(50, 50, 50, 0.1), rgba(50, 50, 50, 0.1)), url('https://wallpapers.com/images/featured/blacksmith-apr0xddr3ld0kkw0.jpg');
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    th, td {
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #f4f4f4;
+    }
+
+    td {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 125%;
+        text-align: left;
+    }
+
+    .payment-form {
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+        .payment-form div {
+            margin-bottom: 15px;
+        }
+
+        .payment-form label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .payment-form input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+    .btn btn-primary {
+        background: navy;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        padding: 15px 20px;
+        border-radius: 25px;
+        border: none;
+        color: black;
+        font-weight: bold;
+        width: 100%;
+    }
+
+        .btn btn-primary:hover {
+            background: #0a4abd;
+        }
+</style>
+
+<table>
+    <tr>
+        <td>Username</td>
+        <td>@Model.Username</td>
+    </tr>
+    <tr>
+        <td>Artwork Name</td>
+        <td>@Model.ArtworkName</td>
+    </tr>
+    <tr>
+        <td>Artisan Name</td>
+        <td>@Model.ArtisanName</td>
+    </tr>
+    <tr>
+        <td>Artwork Price</td>
+        <td>R@(Model.ArtworkPrice)</td>
+    </tr>
+</table>
+
+<div class="payment-form">
+    <form method="post" asp-page-handler="PayNow">
+        <h5>Pay with Card</h5>
+        <div>
+            <label for="cardName">Name on Card:</label>
+            <input type="text" id="cardName" name="PaymentInfo.CardName" required />
+        </div>
+        <div>
+            <label for="cardNumber">Card Number:</label>
+            <input type="text" id="cardNumber" name="PaymentInfo.CardNumber" required />
+        </div>
+        <div>
+            <label for="expiryDate">Expiry Date:</label>
+            <input type="text" id="expiryDate" name="PaymentInfo.ExpiryDate" required />
+        </div>
+        <div>
+            <label for="cvv">CVV:</label>
+            <input type="text" id="cvv" name="PaymentInfo.CVV" required />
+        </div>
+      <!--id links to the javascrip code below-->
+            <button id="Payment" type="submit" class="btn btn-primary">Pay now</button>
+        
+    </form>
+</div>
+<!--pop up message that thanks the user for their purchase-->
+<script>
+    const button = document.getElementById('Payment');
+    button.addEventListener('click', function () {
+        alert('Thank you for your purchase');
+    });
+</script>

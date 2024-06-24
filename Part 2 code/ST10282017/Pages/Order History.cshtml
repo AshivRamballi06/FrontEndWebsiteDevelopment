@@ -1,0 +1,100 @@
+﻿@page
+@model ST10282017.Pages.Order_HistoryModel
+@{
+    ViewData["Title"] = "Order History";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(50, 50, 50, 0.3), rgba(50, 50, 50, 0.3)), url('https://i.pinimg.com/originals/19/87/c8/1987c8851b996bf6b22148d2504edaf1.jpg');
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            text-align: left;
+        }
+
+        td {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 125%;
+            text-align: center;
+        }
+
+        button {
+            background-color: springgreen;
+            padding: 5px 10px;
+            font-family: Helvetica;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+            border: none;
+            color: black;
+        }
+
+            button:hover {
+                background-color: #32cd32; /* Darker shade of springgreen */
+                color: black;
+            }
+    </style>
+</head>
+<body>
+    <h2>Order History for @Model.Username</h2>
+    <br />
+    <br />
+
+    @if (Model.UserOrders == null || Model.UserOrders.Count == 0)
+    {
+        <!--displays error message if the user has no order history-->
+    <p10>No orders found.</p10>
+    <br />
+    <a href="My Work Page"><button>view products</button></a>
+    }
+    else
+    {
+    <table>
+        <thead>
+            <tr>
+                <th>Transaction ID</th>
+                <th>Artwork Name</th>
+                <th>Artwork Price</th>
+                <th>Order Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!--dispays order status dependent ift he artisan has chnaged it or not-->
+            @foreach (var order in Model.UserOrders)
+                {
+            <tr>
+                <td>@order.TransactionID</td>
+                <td>@order.ArtworkName</td>
+                <td>R@(order.ArtworkPrice)</td>
+                <td>@(order.Shipped ? "Shipped" : "Not Shipped")</td>
+            </tr>
+                }
+        </tbody>
+    </table>
+    }
+</body>
+</html>

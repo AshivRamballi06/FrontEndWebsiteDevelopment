@@ -1,0 +1,111 @@
+﻿@page
+@model ST10282017.Pages.ArtisansOrdersModel
+@{
+    ViewData["Title"] = "Artisans Orders";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisans Orders</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(10, 10, 10, 0.3), rgba(10, 10, 10, 0.3)), url('https://rare-gallery.com/uploads/posts/580563-art-board-circle.jpg');
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            text-align: left;
+        }
+
+        td {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 125%;
+            text-align: center;
+        }
+
+        button {
+            background-color: springgreen;
+            padding: 5px 10px;
+            font-family: Helvetica;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+            border: none;
+            color: black;
+        }
+
+            button:hover {
+                background-color: #32cd32; /* Darker shade of springgreen */
+                color: black;
+            }
+    </style>
+</head>
+<body>
+    <h2>Artisans Orders</h2>
+
+    <br />
+    <br />
+
+    <strong>
+        @if (Model.Orders != null && Model.Orders.Any())
+        {
+            <table>
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Client Name</th>
+                        <th>Artwork Name</th>
+                        <th>Artisan Name</th>
+                        <th>Artwork Price</th>
+                        <th>Process Order</th>
+                        <th>Order Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var order in Model.Orders)
+                    {
+                        <tr>
+                            <!-- displaying the columns in my transaction tabe-->
+                            <td>@order.TransactionID</td>
+                            <td>@order.UserName</td>
+                            <td>@order.ArtworkName</td>
+                            <td>@order.ArtisanName</td>
+                            <td>R@(order.ArtworkPrice)</td>
+                            <td>
+                                <form method="post">
+                                    <input type="hidden" name="orderId" value="@order.TransactionID" />
+                                    <button type="submit" formaction="/ArtisansOrders?handler=OrderProcessed">Process order</button>
+                                </form>
+                            </td>
+                            <td>@(order.Shipped ? "Shipped" : "Not Shipped")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p10>No orders found for this artisan.</p10>
+        }
+    </strong>
+</body>
+</html>

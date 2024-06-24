@@ -1,0 +1,50 @@
+﻿@page
+@model ST10282017.Pages.ContactRequestsModel
+@{
+    ViewData["Title"] = "Users that requested you to contact them";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <style>
+        body {
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(50,50,50,0.2), rgba(50,50,50,0.2) ), url('https://png.pngtree.com/background/20230605/original/pngtree-black-telephone-sitting-on-a-table-in-a-dark-room-picture-image_2875268.jpg');
+        }
+
+        .underline-italic {
+            text-decoration: underline;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Users contact requests</h1>
+
+    @if (Model.Requests != null && Model.Requests.Count > 0)
+    {
+        <ul>
+            @foreach (var request in Model.Requests)
+            {
+                <p10>
+                    <br />
+                    <li>
+                        <!--reading the client name, interested artwork and their email from the clients table-->
+                        <span class="underline-italic">@request.ClientName</span> is interested in <span class="underline-italic">@request.InterestedArtwork</span>, please contact them using <span class="underline-italic">@request.ClientEmail</span>
+                    </li>
+                    <br />
+                </p10>
+            }
+        </ul>
+    }
+    else
+    {
+        <p10>No contact requests found.</p10>
+    }
+</body>
+</html>

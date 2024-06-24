@@ -1,0 +1,154 @@
+﻿@page
+@model ST10282017.Pages.ArtisanModel
+@{
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(50, 50, 50, 0.1), rgba(50, 50, 50, 0.1)), url('https://wallpapers.com/images/hd/blacksmith-1412-x-900-wallpaper-tu6f9hxp7vjcrblm.jpg');
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        td {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 125%;
+            text-align: left;
+        }
+
+        img {
+            width: 100px;
+        }
+
+        button, .btn-link {
+            background-color: springgreen;
+            padding: 5px 10px;
+            font-family: Helvetica;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+            border: none;
+            color: black;
+        }
+
+            button:hover, .btn-link:hover {
+                background-color: #32cd32; /* Darker shade of springgreen */
+                color: black;
+            }
+
+        .btn-primary {
+            background-color: deepskyblue;
+        }
+
+            .btn-primary:hover {
+                background-color: #1e90ff;
+            }
+
+        .btn-custom {
+            background-color: red;
+            color: white;
+        }
+
+        .artwork-img {
+            width: 200px; /* Set the desired width */
+            height: 90px; /* Maintain aspect ratio */
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Artisan</h1>
+    <div>
+        <h5>User Information</h5>
+        <p8><strong>Username:</strong> @Model.Username</p8>
+        <br /> <p8><strong>Password:</strong> @Model.Password</p8>
+        <br /> <p8><strong>Email Address:</strong> @Model.EmailAddress</p8>
+    </div>
+    <br />
+  <strong>
+        @if (string.IsNullOrEmpty(Model.Username) || string.IsNullOrEmpty(Model.Password) || string.IsNullOrEmpty(Model.EmailAddress))
+        {
+            <p7>You are not signed in yet. Please sign in.</p7>
+            <form action="/SignIncshtml">
+                <button type="submit"><strong>Click here to sign in</strong></button>
+            </form>
+        }
+        else
+        {
+            <form method="post" asp-page-handler="SignOut">
+                <a href="/AddArtwork"><button type="button"><strong>Add Artwork</strong></button></a>
+                <a href="/ArtisansOrders"><button type="button"><strong>View Orders</strong></button></a>
+                <a href="/ContactRequests?username=@Model.Username" class="btn-link" style="text-decoration: none;"><strong>Contact Requests</strong></a>
+                <button type="submit"><strong>Sign Out</strong></button>
+            </form>
+
+            <h5><center>List of Artworks:</center></h5>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ArtisanID</th>
+                        <th>ArtworkName</th>
+                        <th>ArtisanName</th>
+                        <th>ArtworkPrice</th>
+                        <th>ArtworkImage</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.ListArtworks)
+                    {
+                        <tr>
+                            <td>@item.ArtisanID</td>
+                            <td>@item.ArtworkName</td>
+                            <td>@item.ArtisanName</td>
+                            <td>R@(item.ArtworkPrice.ToString("N2"))</td>
+                            <td>
+                                <!--converting a file to an item to show in my website-->
+                                <!--(Thankachan, 2014)-->
+                                <img src="data:image/jpeg;base64,@(Convert.ToBase64String(item.ArtworkImage))" alt="Artwork Image" />
+                            </td>
+                            <td>
+                                <a class="btn btn-primary" href="/Edit?id=@item.ArtisanID">Edit</a>
+                                <form method="post" asp-page-handler="Delete" style="display:inline;">
+                                    <input type="hidden" name="id" value="@item.ArtisanID" />
+                                    <button class="btn btn-custom" type="submit">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+  </strong>
+</body>
+</html>
+
+<!--References
+Thankachan, M., 2014. How to Display image from database using JavaScript and base64 URI. [Online]
+Available at: https://matt-thankachan.medium.com/how-to-display-image-from-database-using-javascript-and-base64-uri-c45cb3695df7
+[Accessed 16 May 2024].
+-->

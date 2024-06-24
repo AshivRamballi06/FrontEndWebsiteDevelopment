@@ -1,0 +1,71 @@
+﻿@page
+@model ST10282017.Pages.EditModel
+@{
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Artwork</title>
+</head>
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-size: cover;
+        background-position: center;
+        background-image: linear-gradient(rgba(10, 10, 10, 0.3), rgba(10, 10, 10, 0.3)), url('https://png.pngtree.com/thumb_back/fw800/background/20231231/pngtree-vibrant-ethnic-doodle-symmetrical-folk-inspired-design-with-colorful-ornaments-spiritual-image_13881731.png');
+    }
+
+    button {
+        background-color: springgreen;
+        padding: 5px 10px;
+        font-family: Helvetica;
+        font-size: 15px;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: background-color 0.3s, color 0.3s;
+        border: none;
+        color: black;
+    }
+
+        button:hover {
+            background-color: #32cd32; /* Darker shade of springgreen */
+            color: black;
+        }
+
+</style>
+<body>
+    <h1>Edit Artwork</h1>
+    <br />
+    <br />
+    <form method="post" enctype="multipart/form-data">
+       <p10>
+           <strong>
+                <div>
+                    <label for="ArtworkName">Artwork Name:</label>
+                    <input type="text" id="ArtworkName" name="ArtworkName" asp-for="ArtworkName" />
+                </div>
+                <br />
+                <div>
+                    <label for="ArtisanName">Artisan Name:</label>
+                    <input type="text" id="ArtisanName" name="ArtisanName" asp-for="ArtisanName" />
+                </div>
+                <br />
+                <div>
+                    <label for="ArtworkPrice">Artwork Price:</label>
+                    <input type="text" id="ArtworkPrice" name="ArtworkPrice" asp-for="ArtworkPrice" step="any" />
+                </div>
+                <br />
+                <div>
+                    <label for="ArtworkImage">Artwork Image:</label>
+                    <input type="file" id="ArtworkImage" name="ArtworkImage" asp-for="ArtworkImage" />
+                </div>
+                <br />
+                <input type="hidden" asp-for="ArtisanID" />
+                <button type="submit">Save Changes</button>
+           </strong>
+       </p10>
+    </form>
+</body>
+</html>

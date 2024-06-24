@@ -1,0 +1,60 @@
+﻿@page
+@model ST10282017.Pages.DisplayUserInfoModel
+@{
+}
+<! DOCTYPE <html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Information</title>
+</head>
+<style>
+
+    body {
+        
+        background-size: cover;
+        background-position: center;
+        background-image: linear-gradient(rgba(50, 50, 50, 0.3), rgba(50, 50, 50, 0.3)), url('https://static1.squarespace.com/static/5e949a92e17d55230cd1d44f/t/656e39033746406f8fbfb6b9/1701722390838/Graffiti_C_Mac.png?format=1500w');
+        
+    }
+
+    button3 {
+        background-color: springgreen;
+        padding: 5px 10px;
+        font-family: Helvetica;
+        font-size: 15px;
+        color: black;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: background-color 0.3s, color 0.3s;
+    }
+    a1{
+        color: white;
+    }
+</style>
+<body>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <h5><center>User Information</center></h5>
+   <center>
+       <!--dispalying the users information-->
+        <p8><strong>Username:</strong> @Model.Username</p8>
+   <br /> <p8><strong>Password:</strong> @Model.Password</p8>
+    <br /><p8><strong>Email Address:</strong> @Model.EmailAddress</p8>
+    <br />
+    <br />
+    <p9>select one of the following:</p9>
+    <br />
+        <a href="/My Work Page" style="text-decoration:none"><button3><strong>client</strong></button3></a>
+        <a1>OR</a1>
+        <a href="/Artisan" style="text-decoration:none"><button3><strong>artisan</strong></button3></a>
+   </center>
+ 
+    
+</body>
+</html>
+</html>

@@ -1,0 +1,153 @@
+﻿@page
+@model ST10282017.Pages.CartModel
+@{
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(50, 50, 50, 0.1), rgba(50, 50, 50, 0.1)), url('https://png.pngtree.com/background/20230525/original/pngtree-shopping-cart-is-in-a-black-shadowed-background-picture-image_2732008.jpg');
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        td {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 125%;
+            text-align: left;
+        }
+
+        img {
+            width: 100px;}
+
+        button {
+            background-color: springgreen;
+            color: black;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            border: none;
+            text-align: center;
+            display: inline-block;
+            margin-top: 20px;
+            align-self: right;
+        }
+
+        .checkout-button {
+            background-color: navy;
+            color: black;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            border: none;
+            text-align: center;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body2>
+    <h1>Cart</h1>
+    <div>
+        <h5>User Information:</h5>
+        <p8><strong>Username:</strong> @Model.Username</p8>
+      <br />  <p8><strong>Password:</strong> @Model.Password</p8>
+      <br />  <p8><strong>Email Address:</strong> @Model.EmailAddress</p8>
+    </div>
+    <br />
+   <strong>
+        @if (string.IsNullOrEmpty(Model.Username) || string.IsNullOrEmpty(Model.Password) || string.IsNullOrEmpty(Model.EmailAddress))
+        {
+            <p7>You are not signed in yet. Please sign in.</p7>
+            <br />
+            <form action="/SignIncshtml">
+                <button type="submit"><strong>Click here to sign in</strong></button>
+            </form>
+        }
+        else
+        {
+
+            <table>
+                <form method="post" asp-page-handler="SignOut">
+                    <button type="submit"><strong>Sign Out</strong></button>
+                </form>
+                <a>  </a>
+                <!--linking my order history button to my order hsitory page-->
+                
+                <a href="/Order History"><button><strong>order history</strong></button></a>
+                <br />
+                <br />
+                <br />
+                <h5><center>Cart Items:</center></h5>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Artwork Name</th>
+                        <th>Artisan Name</th>
+                        <th>Price</th>
+                        <th>Image</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.CartItems)
+                    {
+                        <tr>
+                            <td>@item.ArtisanID</td>
+                            <td>@item.ArtworkName</td>
+                            <td>@item.ArtisanName</td>
+                            <td>R@(item.ArtworkPrice.ToString("N2"))</td>
+                            <td>
+                                <img src="data:image/jpeg;base64,@(Convert.ToBase64String(item.ArtworkImage))" alt="Artwork Image" />
+                            </td>
+                            <td>
+                                <!--what needs to be removed fro my form when the remove button is clicked -->
+                                <form method="post" asp-page-handler="RemoveFromCart">
+
+                                    <input type="hidden" name="username" value="@Model.Username" />
+                                    <input type="hidden" name="password" value="@Model.Password" />
+                                    <input type="hidden" name="emailAddress" value="@Model.EmailAddress" />
+                                    <input type="hidden" name="artworkName" value="@item.ArtworkName" />
+                                    <button type="submit"><strong>Remove</strong></button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+            <div>
+                <h5><center>Total: R@(Model.CalculateTotal().ToString("N2"))</center></h5>
+            </div>
+            <!-- linking my button to the CheckOut page -->
+            <form method="get" asp-page="/CheckOut">
+                <button type="submit" class="checkout-button"><strong>Check Out</strong></button>
+            </form>
+        }
+   </strong>
+</body2>
+</html>

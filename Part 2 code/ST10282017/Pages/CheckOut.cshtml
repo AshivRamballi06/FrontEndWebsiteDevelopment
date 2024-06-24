@@ -1,0 +1,117 @@
+﻿@page
+@model ST10282017.Pages.CheckOutModel
+@{
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(50, 50, 50, 0.1), rgba(50, 50, 50, 0.1)), url('https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA2L2pvYjE4NThkZXNpZ24tcmVtaXgtMDEtZC5qcGc.jpg');
+        
+        }
+
+        img {
+            width: 100px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            text-align: left;
+        }
+
+        td {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 125%;
+            text-align: center;
+        }
+
+        button {
+            background-color: springgreen;
+            padding: 5px 10px;
+            font-family: Helvetica;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+            border: none;
+            color: black;
+        }
+
+            button:hover {
+                background-color: #32cd32; /* Darker shade of springgreen */
+                color: black;
+            }
+    </style>
+</head>
+<body>
+<strong>
+        @if (Model != null)
+        {
+            <h1>Cart Items</h1>
+            <table>
+                <div>
+                    <h5>Username: @HttpContext.Session.GetString("Username")</h5>
+                </div>
+                <th>ID</th>
+                <th>Artwork Name</th>
+                <th>Artisan Name</th>
+                <th>Price</th>
+                <th>Image</th>
+                <th>Actions</th>
+                @if (Model.CartItems.Any())
+                {
+                    @foreach (var item in Model.CartItems)
+                    {
+                        <tr>
+                            <td>@item.ArtisanID</td>
+                            <td>@item.ArtworkName</td>
+                            <td>@item.ArtisanName</td>
+                            <td>R@(item.ArtworkPrice.ToString("N2"))</td>
+                            <td><img src="data:image/jpeg;base64,@Convert.ToBase64String(item.ArtworkImage)" alt="Artwork Image" /></td>
+                            <td>
+                                <form method="post" asp-page-handler="ConfirmOrder">
+                                    <input type="hidden" name="id" value="@item.ArtisanID" />
+                                    <button type="submit" class="confirm-button">Proceed to payment</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5"><center>Your cart is empty.</center></td>
+                    </tr>
+                }
+            </table>
+
+            <!--showing the total in the cart using the calculation in the .cs code-->
+            <div>
+                <h5><center>Total: R@(Model.TotalAmount.ToString("N2"))</center></h5>
+            </div>
+        }
+
+</strong>
+  
+</body>
+</html>

@@ -1,0 +1,99 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ST10282017
+build_property.RootNamespace = ST10282017
+build_property.ProjectDir = C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/About Us.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXQgVXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/AddArtwork.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkQXJ0d29yay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Artisan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXJ0aXNhbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/ArtisansOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXJ0aXNhbnNPcmRlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Cart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/CheckOut.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hlY2tPdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Contact Us.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdCBVcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/ContactRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdFJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/DisplayUserInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlzcGxheVVzZXJJbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/My Work Page.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXkgV29yayBQYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Order History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXIgSGlzdG9yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Payment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGF5bWVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/SignIncshtml.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2lnbkluY3NodG1sLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/plonk/OneDrive - ADvTECH Ltd/Documents/Visual Studio 2022/ST10282017/ST10282017/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jd6bci1i6d

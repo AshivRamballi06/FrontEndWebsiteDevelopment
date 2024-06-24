@@ -1,0 +1,63 @@
+﻿@page
+@model ST10282017.Pages.SignInModel
+@{
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Cover</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(200,200,200,0.2), rgba(200,200,200,0.2) ), url('https://i.pinimg.com/originals/2e/61/35/2e61355bc2e9b1fae1c3513dfa85b0b7.jpg');
+        }
+
+        .login-wrap {
+            width: 100%;
+            margin: auto;
+            max-width: 525px;
+            min-height: 540px;
+            position: relative;
+        }
+
+    </style>
+</head>
+<body1>
+    <div class="login-wrap">
+        <div class="login-html">
+            <input id="tab-1" type="radio" name="tab" class="sign-in" checked><label for="tab-1" class="tab">Sign In</label>
+            <input id="tab-2" type="radio" name="tab" class="sign-up"><label for="tab-2" class="tab"></label>
+
+            <div class="login-form">
+                <div class="sign-in-htm">
+                    <form method="post">
+                        <div class="group">
+                            <br />
+                            <label for="username" class="label">Username</label>
+                            <input id="username" name="Username" type="text" class="input">
+                        </div>
+                        <div class="group">
+                            <label for="password" class="label">Password</label>
+                            <input id="password" name="Password" type="password" class="input" data-type="password">
+                        </div>
+                        <div class="group">
+                            <button type="submit" name="SignIn" class="button">Sign In</button>
+                        </div>
+                        @if (!string.IsNullOrEmpty(Model.SignInMessage))
+                        {
+                            <div class="group">
+                                <!--reads the sign in message -->
+                                <p7>@Model.SignInMessage</p7>
+                            </div>
+                        }
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body1>
+</html>

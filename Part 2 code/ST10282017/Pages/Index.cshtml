@@ -1,0 +1,142 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Cover</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(200,200,200,0.2), rgba(200,200,200,0.2) ), url('https://i.pinimg.com/originals/2e/61/35/2e61355bc2e9b1fae1c3513dfa85b0b7.jpg');
+            <!-- (Diver, n.d)-->
+        }
+
+        .text-center {
+            text-align: center;
+            <!-- (Howes, 2014)-->
+        }
+
+        strong {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="text-center">
+        <h1>Welcome to the KhumaloCraft Home Page</h1>
+        <p1>
+            <strong>
+                "Embrace art"
+                <br>"kuns aangryp"
+                <br>"bamba ubugcisa"
+                <br>"apoderarse del arte"
+                <br>"cogliere l'art"
+            </strong>
+        </p1>
+        <br />
+        
+        <p9>
+            <strong>
+                SCROLL TO SIGN UP:
+            </strong>
+        </p9>
+    </div>
+</body>
+<br />
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <title>Form</title>
+</head>
+
+<head>
+
+    <body1>
+        <div class="login-wrap">
+            <div class="login-html">
+                <input id="tab-2" type="radio" name="tab" class="sign-up" checked><label for="tab-2" class="tab">Sign Up</label>
+
+                <div class="login-form">
+                    <div class="sign-up-htm">
+                        <form method="post">
+                           
+                            <div class="group">
+                                <br />
+                                <label for="username" class="label">Username</label>
+                                <input id="username" name="Username" type="text" class="input" asp-for="Username">
+                            </div>
+                            <div class="group">
+                                <label for="password" class="label">Password</label>
+                                <input id="password" name="Password" type="password" class="input" asp-for="Password" data-type="password">
+                            </div>
+                            <div class="group">
+                                <label for="repeatPassword" class="label">Repeat Password</label>
+                                <input id="repeatPassword" name="RepeatPassword" type="password" class="input" asp-for="RepeatPassword" data-type="password" onkeyup="checkPasswordMatch()">
+                                <p id="passwordError" style="color: red; display: none;">Passwords do not match</p>
+                            </div>
+
+                            <div class="group">
+                                <label for="emailAddress" class="label">Email Address</label>
+                                <input id="emailAddress" name="EmailAddress" type="text" class="input" asp-for="EmailAddress">
+                            </div>
+                            <div class="group">
+                                <button id="SignUp" type="submit" class="button">Sign Up</button>
+                            </div>
+                            <p7>Already have an account?</p7>
+                            <br />
+                            <br />
+                            <div class="group">
+                                <a href="/SignIncshtml" style="text-decoration:none"><button id="SignInLink" type="button" class="button" onclick="redirectToSignIn()">Sign in here</button></a>
+                            </div>
+                            </script>
+                            <script>
+                                const button = document.getElementById('SignUp');
+                                button.addEventListener('click', function () {
+                                    alert('You have successfully been signed up');
+                                });
+                            </script>
+                            <!--error mesage to make sure passwords are the same-->
+                            <!--(Abu, 2023):-->
+                            <script>
+                                function checkPasswordMatch() {
+                                    var password = document.getElementById('password').value;
+                                    var repeatPassword = document.getElementById('repeatPassword').value;
+                                    var passwordError = document.getElementById('passwordError');
+
+                                    if (password !== repeatPassword) {
+                                        passwordError.style.display = 'block';
+                                    } else {
+                                        passwordError.style.display = 'none';
+                                    }
+                                }
+                            </script>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body1>
+</head>
+<br />
+<br />
+<br />
+</html> 
+<!--References
+Abu, J., 2023. Write Your Own Password Validation with JavaScript. [Online]
+Available at: https://webdesign.tutsplus.com/password-validation-with-javascript--cms-107222t
+[Accessed 20 May 2024].
+Diver, n.d. African Mask Art Wallpaper. [Online]
+Available at: https://wallpapers.com/wallpapers/african-mask-art-bwlwif1vdtpf51zy.html
+[Accessed March 29 2024].
+Howes, L., 2014. style="text-align:center" vs align="center" vs <center>. [Online]
+Available at: https://www.codecademy.com/forum_questions/5397a5d07c82cadf2b000544
+[Accessed march 29 2024].
+-->

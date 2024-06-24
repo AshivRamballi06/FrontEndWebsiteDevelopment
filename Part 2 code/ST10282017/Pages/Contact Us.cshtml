@@ -1,0 +1,72 @@
+﻿@page
+@model ST10282017.Pages.Contact_UsModel
+@{
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Cover</title>
+    <style>
+        html, body {
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(150,150,150,0.1), rgba(150,150,150,0.1) ), url('https://m.atostogoskaime.lt/data/gallery/large/puodininkyste_4_.jpg');
+            /*(Atostogos Kaime, n.d)*/
+        }
+
+        label {
+            font-weight: 500;
+        }
+
+        input {
+            width: 100%;
+            margin-bottom: 1.5rem;
+            padding: 0.5rem;
+            border-radius: 8px;
+        }
+
+        form {
+            padding: 1.5rem;
+            border-radius: 8px;
+            background-color: #0000007a;
+            /*(Fitzgerald, 2024)*/
+        }
+    </style>
+</head>
+<body>
+    <h3>Request contact:</h3>
+  
+    <br>
+    <form method="post">
+        <label for="name"><b style="color:white">Name:</b></label>
+        <input type="text" name="Name" asp-for="Name" placeholder="Enter your name" required> <!--(Belzie, 2023)-->
+
+        <label for="email"><b style="color:white">Email:</b></label>
+        <input type="email" name="Email" asp-for="Email" placeholder="Enter your Email" required>
+        
+        <label for="ArtisanName"><b style="color:white">Artisan Name:</b></label>
+        <input type="ArtisanName" name="ArtisanName" asp-for="Email" placeholder="Artisan Name" required> <!--(Chris, 2022)-->
+
+        <label for="message"><b style="color:white">Artwork that you are interested in:</b></label>
+        <input type="text" name="ArtworkInterested" asp-for="ArtworkInterested" placeholder="Enter the Artwork Name">
+
+        <!--id matches the one in the javascript below-->
+        <button id="Contact" type="submit">Submit</button>
+    </form>
+
+    <!--display a message to show when the submit button is clicked-->
+    <script>
+        const button = document.getElementById('Contact');
+        button.addEventListener('click', function () {
+            alert('The artisan will get in contact soon');
+        });
+    </script>
+
+</body>
+</html>

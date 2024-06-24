@@ -1,0 +1,17 @@
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\ST10282017.exe
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\ST10282017.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\ST10282017.deps.json
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\ST10282017.runtimeconfig.json
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\ST10282017.pdb
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\Azure.Core.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\Azure.Search.Documents.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\System.Data.SqlClient.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\System.Memory.Data.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\runtimes\win-arm64\native\sni.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\runtimes\win-x64\native\sni.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\runtimes\win-x86\native\sni.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\plonk\OneDrive - ADvTECH Ltd\Documents\Visual Studio 2022\ST10282017\ST10282017\obj\Release\net8.0\PubTmp\Out\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll

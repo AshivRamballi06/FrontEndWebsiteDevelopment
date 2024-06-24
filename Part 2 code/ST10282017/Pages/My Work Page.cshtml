@@ -1,0 +1,56 @@
+﻿@page
+@model ST10282017.Pages.My_Work_PageModel
+@{
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Cover</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            background-position: center;
+            background-image: linear-gradient(rgba(150, 150, 150, 0.1), rgba(150, 150, 150, 0.1)), url('https://xmple.com/wallpaper/graph-paper-grey-black-grid-3840x2160-c2-000000-2f4f4f-l2-9-360-a-60-f-20.svg');
+        }
+    </style>
+</head>
+<body>
+    <h4> Our Artworks </h4>
+    <center>
+        <p5>
+            At KhumaloCraft Emporium, we showcase our artisans handcrafted products with the goal of connecting artisans worldwide with a discerning audience.
+            <br /> here are some of our artisans artworks that are for sale:
+            <br /> (if the artwork is here then it is available) 
+        </p5>
+    </center>
+    <br />
+
+    <div class="artwork-container">
+        @foreach (var artwork in Model.Artworks)
+        {
+            <div class="artworks-item">
+                <center>
+                    <!--displaying all the artworks in my artisans database-->
+                    <center> <img src="data:image/jpeg;base64,@(Convert.ToBase64String(artwork.ArtworkImage))" width="900" height="400" /></center>
+                    <p6>
+                        <br /> ID: @artwork.ArtisanID
+                        <br />Artwork name: @artwork.ArtworkName
+                        <br /> Artist: @artwork.ArtisanName
+                        <br /> Price: R@(artwork.ArtworkPrice.ToString("N2"))
+                        <br />
+                        <form method="post" asp-page-handler="AddToCart">
+                            <input type="hidden" name="artworkName" value="@artwork.ArtworkName" />
+                            <a href="/Cart"><button>Add to cart</button></a>
+                        </form>
+                    </p6>
+                </center>
+            </div>
+        }
+    </div>
+    <br >
+    <br >
+</body>
+</html>
